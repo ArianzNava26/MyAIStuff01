@@ -1,2 +1,4 @@
 echo 'Kita Mulai Proses Download Sekarang!'
-bash a.sh
+bash MyAIStuff01/a.sh
+
+
