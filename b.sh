@@ -157,4 +157,6 @@ find "$MODELS_DIR/diffusion_models" "$MODELS_DIR/text_encoders" "$MODELS_DIR/vae
 
 log "Semua unduhan yang diminta selesai. Restart ComfyUI atau refresh daftar model."
 
-bash c.sh
+bash MyAIStuff01/c.sh
+
+
