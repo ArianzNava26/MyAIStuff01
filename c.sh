@@ -116,4 +116,6 @@ fi
 echo
 echo "SELESAI. Empat model sudah tersedia di folder models ComfyUI."
 echo "Kembali ke ComfyUI, tekan refresh pada Missing Models atau restart ComfyUI."
-bash selesai.sh
+
+bash MyAIStuff01/selesai.sh
+
